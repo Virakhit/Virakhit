@@ -7,6 +7,11 @@
 
 ---
 
+### 🖥️ Windows projects
+
+- **[Orbit Desktop](https://github.com/Virakhit/Orbit-Desktop)** · Ask about the active window in Thai or English, highlight a control, or review a proposed edit before Orbit types it. Built in Rust for Windows 11. *Preview.*
+- **[Dump](https://github.com/Virakhit/Dump)** · Share files directly between trusted Windows devices on the same local network. No account or cloud storage required. *Alpha.*
+
 ### 🌐 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Virakhit)
